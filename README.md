@@ -25,3 +25,7 @@ This repository contains example files only, not Origin Studio's source code. [O
 [Website](https://offclockorigin.com/) · [CLOCK OUT](https://offclockorigin.com/play) · [Origin Forge](https://offclockorigin.com/forge) · [X](https://x.com/OffclockOrigin) · [Telegram](https://t.me/offclockoriginofficial) · [YouTube](https://www.youtube.com/@OffClockOrigin)
 
 Project reference: [Whitepaper](https://offclockorigin.com/whitepaper) · [Tokenomics](https://offclockorigin.com/tokenomics) · [Official OFFC/SOL chart](https://dexscreener.com/solana/FRuyG5ukixzwhagn5nX1ywR2G2DjMXGcwJXMX6iXQtYE). No token or wallet is needed for this demo.
+
+## Keep exploring
+
+Read the [OFFCLOCK technology guide](TECHNOLOGY.md) for Origin Studio, the seven community tools, and Origin Forge. To rerun the three repository checks with Python 3, use `python3 test_examples.py` from this folder.
