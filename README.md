@@ -1,0 +1,27 @@
+# Origin Studio: One-byte SHA-256 demo
+
+Two sample files look almost identical. Change **A** to **B** in one line and the SHA-256 checksum changes. Try it with [OFFCLOCK Origin Studio](https://offclockorigin.com/technology#origin-studio), a free browser tool that processes selected files locally.
+
+## Try the comparison
+
+1. Download [original.txt](original.txt) and [one-byte-changed.txt](one-byte-changed.txt). Save the raw files rather than copying text from the rendered GitHub page.
+2. Open [Origin Studio](https://offclockorigin.com/technology#origin-studio). Select `original.txt`, paste the reference below, and select **Create fingerprint**. Expect an exact-byte match.
+3. Select `one-byte-changed.txt`, use the same reference, and select **Create fingerprint** again. Expect a mismatch.
+
+**Reference SHA-256 for the original:**
+
+```text
+f68a5a6a39d96d9aa654c8edf97590e16a01691b1e73e08297b534f1e185fe15
+```
+
+Linux users can also verify both distributed files against [SHA256SUMS](SHA256SUMS) from the repository root: `sha256sum -c SHA256SUMS`.
+
+A match means the file matches the reference bytes. It does not prove that the file is safe or who created it. For a real download, get the checksum from a publisher or another source you trust.
+
+This repository contains example files only, not Origin Studio's source code. [Official website](https://offclockorigin.com/) · [Product walkthrough](https://offclockorigin.com/videos/origin-demo)
+
+## Official OFFCLOCK links
+
+[Website](https://offclockorigin.com/) · [CLOCK OUT](https://offclockorigin.com/play) · [Origin Forge](https://offclockorigin.com/forge) · [X](https://x.com/OffclockOrigin) · [Telegram](https://t.me/offclockoriginofficial) · [YouTube](https://www.youtube.com/@OffClockOrigin)
+
+Project reference: [Whitepaper](https://offclockorigin.com/whitepaper) · [Tokenomics](https://offclockorigin.com/tokenomics) · [Official OFFC/SOL chart](https://dexscreener.com/solana/FRuyG5ukixzwhagn5nX1ywR2G2DjMXGcwJXMX6iXQtYE). No token or wallet is needed for this demo.
