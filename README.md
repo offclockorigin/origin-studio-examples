@@ -1,3 +1,5 @@
+[![Checksum examples](https://github.com/offclockorigin/origin-studio-examples/actions/workflows/checksums.yml/badge.svg?branch=main)](https://github.com/offclockorigin/origin-studio-examples/actions/workflows/checksums.yml)
+
 # Origin Studio: One-byte SHA-256 demo
 
 Two sample files look almost identical. Change **A** to **B** in one line and the SHA-256 checksum changes. Try it with [OFFCLOCK Origin Studio](https://offclockorigin.com/technology#origin-studio), a free browser tool that processes selected files locally.
