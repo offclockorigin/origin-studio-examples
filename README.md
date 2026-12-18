@@ -31,3 +31,10 @@ Project reference: [Whitepaper](https://offclockorigin.com/whitepaper) · [Token
 ## Keep exploring
 
 Read the [OFFCLOCK technology guide](TECHNOLOGY.md) for Origin Studio, the seven community tools, and Origin Forge. To rerun the three repository checks with Python 3, use `python3 test_examples.py` from this folder.
+
+
+## Origin Forge: File encryption walkthrough
+
+[Watch the 20-second demo (MP4)](./origin-forge-encryption-demo.mp4) to see a sample file encrypted in the browser, downloaded as a vault, then decrypted to restore the original. The video is captioned and has no audio.
+
+[Try Origin Forge](https://offclockorigin.com/forge). Keep your password safe: a lost vault password cannot be recovered.
