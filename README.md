@@ -38,3 +38,10 @@ Read the [OFFCLOCK technology guide](TECHNOLOGY.md) for Origin Studio, the seven
 [Watch the 20-second demo (MP4)](./origin-forge-encryption-demo.mp4) to see a sample file encrypted in the browser, downloaded as a vault, then decrypted to restore the original. The video is captioned and has no audio.
 
 [Try Origin Forge](https://offclockorigin.com/forge). Keep your password safe: a lost vault password cannot be recovered.
+
+
+## Public forensic tools catalog
+
+OFFCLOCK Origin Studio version 1 is listed in the [NIST Computer Forensics Tools & Techniques Catalog (Hash Analysis)](https://toolcatalog.nist.gov/search/index.php?all_tools=all&ff_id=8&1%5B%5D=any&2%5B%5D=any&3%5B%5D=any&4%5B%5D=any&5%5B%5D=any&6%5B%5D=any&7%5B%5D=any). The catalog entry links to this example repository and the official product walkthrough.
+
+The entry contains developer-reported information. Inclusion does not mean NIST endorsement, certification, or independent testing of Origin Studio, OFFCLOCK Origin, or the OFFC token. The demo is free without a wallet or token purchase; see the [project risk disclosure](https://offclockorigin.com/risks) for separate token information.
